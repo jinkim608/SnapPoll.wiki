@@ -1,0 +1,1 @@
+![](https://github.com/jinkim608/SnapPoll/blob/master/Assets/Image/ArchitectureDiagram_v1.png)

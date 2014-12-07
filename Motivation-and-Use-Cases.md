@@ -11,6 +11,6 @@ Questionnaire, a traditional survey method, often requires a survey creator to w
 
 - You want to get some quick and simple demographic info on a large crowd, but not necessarily by individuals.
 
-![](https://github.com/jinkim608/SnapPoll/blob/master/Assets/Image/sticker_survey.jpg)
+    ![](https://github.com/jinkim608/SnapPoll/blob/master/Assets/Image/sticker_survey.jpg)
 
 [1]: https://www.looktracker.com/blog/eye-tracking-case-study/burger-joint-restaurant-menu-eye-tracking-study/

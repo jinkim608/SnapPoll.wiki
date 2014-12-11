@@ -1,11 +1,11 @@
-##REST API (Node.js + Express module)
+REST API (Node.js + Express module)
 
-####API v1 Endpoint
+#API v1 Endpoint
 http://snappoll.herokuapp.com/api
 
-####Poll
+#Poll
 
-######GET /poll
+###GET /poll
 Retrieve all polls in the table
 
 Example request: http://snappoll.herokuapp.com/api/poll
@@ -40,7 +40,7 @@ Example result:
 }]
 ````
 
-###### GET /poll/:poll_id
+### GET /poll/:poll_id
 Retrieve a poll with the passed in poll_id
 
 Example request: http://snappoll.herokuapp.com/api/poll/1
@@ -75,7 +75,7 @@ Example result:
 }
 ````
 
-######GET /poll/my/:user_id
+###GET /poll/my/:user_id
 
 Retrieve all polls where poll creator matches user_id(work in progress)
 
@@ -111,7 +111,7 @@ Example result:
 }]
 ````
 
-######GET /poll/invited/:user_id
+###GET /poll/invited/:user_id
 Retrieve all polls I am invited to(work in progress)
 
 Example request: http://snappoll.herokuapp.com/api/poll/invited/user@email.com
@@ -146,7 +146,7 @@ Example result:
 }]
 ````
 
-###### POST /poll
+### POST /poll
 Create a new poll
 
 Example request: http://snappoll.herokuapp.com/api/poll
@@ -177,7 +177,7 @@ Example result:
 }
 ````
 
-######DELETE /poll/:poll_id
+###DELETE /poll/:poll_id
 Delete the poll that matches poll_id
 
 Example request: http://snappoll.herokuapp.com/api/poll/21

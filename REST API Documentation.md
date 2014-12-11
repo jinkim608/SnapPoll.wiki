@@ -81,8 +81,9 @@ Retrieve all polls where poll creator matches user_id(work in progress)
 
 Example request: http://snappoll.herokuapp.com/api/poll/my/user@email.com
 
+Response format:
 ````
-Response format: [{
+[{
     "poll_id":  [Integer, table - generated],
     "creator_id":  [String, username(email)],
     "question":  [String],
@@ -152,16 +153,14 @@ Example request: http://snappoll.herokuapp.com/api/poll
 
 Request parameter:
 
-    param key type description
-creator_id String current user_id(email)
-question String a question text
-for the poll
-title String(optional) a title text
-for the poll, in Android client, there is a
-default value
-multiple_response_allowed Boolean allow one respondent to indicate multiple responses
-reference_url String url to the visual reference(anonymous image upload on Imgur from Android client)
-reference_delete_hash String(optional) a hash value required to delete the anonymous upload image on Imgur
+| param key                 | type    | description                                                                       |
+|---------------------------|---------|-----------------------------------------------------------------------------------|
+| creator_id                | String  | current user_id (email)                                                           |
+| question                  | String  | a question text for the poll                                                      |
+| title                     | String  | (optional) a title text for the poll, in Android client, there is a default value |
+| multiple_response_allowed | Boolean | allow one respondent to indicate multiple responses                               |
+| reference_url             | String  | url to the visual reference (anonymous image upload on Imgur from Android client) |
+| reference_delete_hash     | String  | (optional) a hash,value required to delete the anonymous upload image on Imgur    |
 
 Example result:
 ````
@@ -183,4 +182,8 @@ Delete the poll that matches poll_id
 
 Example request: http://snappoll.herokuapp.com/api/poll/21
 
-Example result(work in progress) {}
+Example result(work in progress)
+````
+{
+}
+````
